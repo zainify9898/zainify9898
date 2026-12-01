@@ -40,7 +40,7 @@ I'm a first-year BS Artificial Intelligence student building real-world AI — m
 ## 📫 Connect With Me
 
 - 🌐 Portfolio: [zainify9898.github.io](https://zainify9898.github.io) · [portfolio-muhammad-zain.vercel.app](https://portfolio-muhammad-zain.vercel.app)
-- 💼 LinkedIn: [Muhammad Zain Ul Islam](https://www.linkedin.com/in/muhammad-zain-ul-islam-5b1a2138b)
+- 💼 LinkedIn: [Muhammad Zain Ul Islam](https://www.linkedin.com/in/muhammadzainulislam)
 - 📧 Email: zainisaad453@gmail.com
 
 ---
